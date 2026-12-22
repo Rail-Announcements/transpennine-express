@@ -1,0 +1,6 @@
+id,script,inflection,comment,type,suppress
+1084,dont forget to lock the door,e,,toilet,
+1085,sorry this toilet is out of service,e,,toilet,
+1086,the door is locked,e,,toilet,
+1087,the door is now unlocked,e,,toilet,
+1088,this toilet is occupied,e,,toilet,
